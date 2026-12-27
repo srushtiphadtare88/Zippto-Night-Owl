@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+duckdb
+sqlglot
+plotly
+scipy
+google-generativeai
+reportlab
+pyarrow
