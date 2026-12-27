@@ -1,4 +1,5 @@
 # Zippto Night Owl
+
 ## Night Delivery Profitability Analysis
 
 An end-to-end data analytics project investigating whether Zippto's midnight-to-4 AM grocery delivery service creates profitable growth or financial losses.
@@ -46,18 +47,19 @@ This project evaluates night-time unit economics, customer behaviour, city-level
 
 ## Repository Structure
 
-- `app.py` — Streamlit dashboard application.
+- `app.py` — Original local Streamlit dashboard application.
+- `public_app.py` — Privacy-safe public dashboard application.
 - `src/` — Data cleaning, analysis, experiment and report-generation modules.
 - `dashboard/` — Dashboard charts and chatbot.
+- `dashboard/public_chatbot.py` — Public dashboard chatbot.
 - `sql/` — SQL queries used for report validation.
 - `reports/` — Final analytical report.
-- `audit_data.py` and other root scripts — Data inspection and verification utilities.
+- `data/zippto_public.duckdb` — Aggregate-only public database.
 
 ## Data Privacy
 
-Raw challenge data, processed datasets, database files and credentials are excluded from this repository. The project uses locally available challenge data for analysis.
+Raw challenge data, the original private database, processed datasets and credentials are excluded from this repository. Only verified aggregate data is included for public dashboard functionality. Store labels are anonymized, and published store groups meet a minimum threshold of 10 orders.
 
 ## Project Status
 
-The analytical report and SQL validation have been completed. Public dashboard deployment is pending.
-
+The analytical report and SQL validation have been completed. Public dashboard deployment is in progress.
