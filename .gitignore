@@ -37,3 +37,7 @@ Thumbs.db
 
 # Processed data
 *.parquet
+
+# Local configuration and credentials
+.streamlit/config.toml
+*.pem
