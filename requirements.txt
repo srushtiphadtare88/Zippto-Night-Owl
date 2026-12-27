@@ -8,3 +8,4 @@ scipy
 google-generativeai
 reportlab
 pyarrow
+google-genai
